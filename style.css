@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Importação das fontes necessárias */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Montserrat:wght@500;700&display=swap');
+
+:root {
+    /* --- Cores: Primary --- */
+    --color-green-500: hsl(158, 36%, 37%);
+    --color-green-700: hsl(158, 42%, 18%);
+
+    /* --- Cores: Neutral --- */
+    --color-black: hsl(212, 21%, 14%);
+    --color-grey: hsl(228, 12%, 48%);
+    --color-cream: hsl(30, 38%, 92%);
+    --color-white: hsl(0, 0%, 100%);
+
+    /* --- Tipografia: Famílias de Fonte --- */
+    --font-family-base: 'Montserrat', sans-serif;
+    --font-family-accent: 'Fraunces', serif;
+
+    /* --- Tipografia: Pesos (Font Weights) --- */
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+
+    /* --- Tipografia: Tamanhos --- */
+    --font-size-body: 0.875rem;
+    /* 14px */
+
+    /* --- Layout Breakpoints (Para uso em @media queries) --- */
+    --breakpoint-mobile: 375px;
+    --breakpoint-desktop: 1440px;
+}
+
+body {
+    font-family: var(--font-family-base);
+    background-color: var(--color-cream);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 2rem;
+    color: var(--color-black);
+    font-family: var(--font-family-accent);
+    margin-top: 0.5rem;
+
+}
+
+article {
+    display: flex;
+    max-width: 600px;
+    min-height: 400px;
+    background-color: var(--color-white);
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.img-perfume {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.infos {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.perfume {
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+    letter-spacing: 0.313rem;
+    color: var(--color-grey);
+    font-size: 0.75rem;
+}
+
+.text {
+    color: var(--color-grey);
+    font-size: 0.9rem;
+    line-height: 1.58rem;
+    font-weight: 500;
+}
+
+.prices {
+    display: flex;
+    align-items: center;
+}
+
+.sale-price {
+    color: var(--color-green-500);
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: var(--font-family-accent);
+    margin-right: 1.2rem;
+}
+
+.list-price {
+    color: var(--color-grey);
+    font-size: 0.9rem;
+}
+
+button {
+    display: flex;
+    border: none;
+    outline: none;
+    background-color: var(--color-green-500);
+    color: var(--color-white);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    font-size: 0.875rem;
+    padding: 14px;
+    width: 100%;
+    gap: 5px;
+    
+}
